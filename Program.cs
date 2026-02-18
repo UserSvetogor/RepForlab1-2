@@ -1,2 +1,3 @@
-﻿// See https://aka.ms/new-console-template for more information
-Console.WriteLine("Hello, World!");
+﻿Console.WriteLine("Whats your name?");
+string name = Console.ReadLine();
+Console.WriteLine("Privet, "+name);
