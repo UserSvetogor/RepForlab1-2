@@ -1,3 +1,12 @@
-﻿Console.WriteLine("Whats your name?");
+﻿
+Console.WriteLine("Kakoe tvoye imya?");
 string name = Console.ReadLine();
-Console.WriteLine("Privet, "+name);
+if (name.Length> 20)
+{
+    Console.WriteLine("Zdravstvuite, "+name);
+}
+else
+{
+    Console.WriteLine("Privet, "+name);
+}
+
